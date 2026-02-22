@@ -1,16 +1,36 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm HomieTal</h1>
+<h3 align="center">Full Stack Developer | Hacker | Tech Enthusiast</h3>
 
-<!--
-**HomieTal/HomieTal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 🚀 About Me
+- 🔭 I’m currently working on Web Applications
+- 🌱 I’m learning Advanced Backend Development
+- 💬 Ask me about HTML, CSS, Python, Java
+- ⚡ Fun fact: I love building secure systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack
+- 💻 HTML | CSS | JavaScript
+- 🐍 Python
+- ☕ Java
+- 🛢️ MySQL
+
+---
+
+### 📊 GitHub Stats
+
+![HomieTal's GitHub stats](https://github-readme-stats.vercel.app/api?username=HomieTal&show_icons=true&theme=tokyonight)
+
+---
+
+### 🔥 Streak Stats
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=HomieTal&theme=tokyonight)
+
+---
+
+### 📫 Connect With Me
+- LinkedIn: (Add your link)
+- Portfolio: (Add your link)
